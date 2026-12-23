@@ -1,0 +1,10 @@
+file,rows,duplicates,null_columns
+olist_customers_dataset.csv,99441,0,Clean (No Nulls)
+olist_geolocation_dataset.csv,1000163,261831,Clean (No Nulls)
+olist_order_items_dataset.csv,112650,0,Clean (No Nulls)
+olist_order_payments_dataset.csv,103886,0,Clean (No Nulls)
+olist_order_reviews_dataset.csv,99224,0,"review_comment_title:87656, review_comment_message:58247"
+olist_orders_dataset.csv,99441,0,"order_approved_at:160, order_delivered_carrier_date:1783, order_delivered_customer_date:2965"
+olist_products_dataset.csv,32951,0,"product_category_name:610, product_name_lenght:610, product_description_lenght:610, product_photos_qty:610, product_weight_g:2, product_length_cm:2, product_height_cm:2, product_width_cm:2"
+olist_sellers_dataset.csv,3095,0,Clean (No Nulls)
+product_category_name_translation.csv,71,0,Clean (No Nulls)

@@ -1,0 +1,82 @@
+﻿customer_state,delivery_status,orders_count,avg_review_score
+SP,On Time,38108,4.33
+MG,On Time,10717,4.28
+RJ,On Time,10689,4.24
+RS,On Time,4962,4.31
+PR,On Time,4677,4.31
+SC,On Time,3201,4.29
+BA,On Time,2799,4.15
+SP,Delayed,2387,2.91
+DF,On Time,1933,4.26
+GO,On Time,1797,4.24
+ES,On Time,1751,4.26
+RJ,Delayed,1664,2.13
+PE,On Time,1421,4.3
+SP,Not Delivered,1251,1.76
+CE,On Time,1083,4.25
+PA,On Time,829,4.15
+MT,On Time,826,4.25
+MG,Delayed,638,2.67
+MS,On Time,620,4.37
+MA,On Time,576,4.18
+RJ,Not Delivered,499,1.63
+PB,On Time,460,4.27
+BA,Delayed,457,2.57
+RN,On Time,423,4.4
+PI,On Time,400,4.29
+RS,Delayed,382,2.51
+SC,Delayed,346,2.61
+AL,On Time,302,4.31
+SE,On Time,284,4.25
+MG,Not Delivered,280,1.76
+PR,Delayed,246,2.91
+ES,Delayed,244,2.74
+TO,On Time,239,4.29
+RO,On Time,236,4.21
+CE,Delayed,196,2.19
+PE,Delayed,172,2.28
+GO,Delayed,160,2.54
+DF,Delayed,147,2.43
+MA,Delayed,141,2.4
+AM,On Time,139,4.28
+BA,Not Delivered,124,1.86
+PR,Not Delivered,122,1.77
+RS,Not Delivered,122,1.81
+PA,Delayed,117,2.13
+AL,Delayed,95,2.31
+SC,Not Delivered,90,1.75
+MS,Delayed,81,2.63
+AC,On Time,77,4.18
+PI,Delayed,76,2.44
+AP,On Time,64,4.22
+GO,Not Delivered,63,2.1
+MT,Delayed,60,2.66
+DF,Not Delivered,60,1.69
+PE,Not Delivered,59,1.91
+PB,Delayed,57,2.47
+CE,Not Delivered,57,1.75
+RN,Delayed,51,2.04
+SE,Delayed,51,1.94
+ES,Not Delivered,38,1.92
+RR,On Time,36,4.19
+TO,Delayed,35,3.2
+MA,Not Delivered,30,1.97
+PA,Not Delivered,29,1.79
+MT,Not Delivered,21,2.24
+PI,Not Delivered,19,2.05
+PB,Not Delivered,19,2.33
+AL,Not Delivered,16,1.5
+SE,Not Delivered,15,1.6
+MS,Not Delivered,14,1.57
+RN,Not Delivered,11,1.78
+RO,Not Delivered,10,1.3
+RO,Delayed,7,2.57
+AM,Delayed,6,2.83
+TO,Not Delivered,6,1.5
+RR,Not Delivered,5,1.2
+RR,Delayed,5,1.8
+AC,Delayed,3,1.67
+AM,Not Delivered,3,1.5
+AP,Delayed,3,4.67
+AP,Not Delivered,1,1.0
+AC,Not Delivered,1,1.0
